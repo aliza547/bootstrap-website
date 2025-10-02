@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Mania | Bootstrap</title>
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body style="background-color: black;">
+    <!-- header-top  -->
+    <div class="alert alert-primary text-center m-0 p-1" role="alert">
+    A simple success alert—check it out!
+    </div>
+
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#"><b>Car's Mania</b></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#about">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#services">Services</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link active dropdown-toggle" href="#models" data-bs-toggle="dropdown">
+            Models
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#models">Lamborghini</a></li>
+            <li><a class="dropdown-item" href="#models">Vigo</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#models">See All</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#contact">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+    </nav>
+
+    <!-- carousel  -->
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner mt-0">
+    <div class="carousel-item active">
+      <img src="https://wallpapers.com/images/hd/lamborghini-pictures-hfkgxahfsg0ury6k.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Blue Lamborghini</h5>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.ytimg.com/vi/becksv7ZprM/maxresdefault.jpg" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>New Lamborghini Revuelto</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://supercarblondie.com/wp-content/uploads/Lamborghini-Urus.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Lamborghini Urus</h5>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+    </div>
+
+    <!-- About Us  -->
+    <div class="container col-xxl-8 px-4 py-5" id="about">
+    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+      <div class="col-10 col-sm-8 col-lg-6">
+        <img src="http://www.hdcarwallpapers.com/walls/lamborghini_gallardo_valentino_balboni-normal.jpg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy">
+      </div>
+      <div class="col-lg-6">
+        <h1 class="display-5 fw-bold lh-1 mb-3 text-light">Lamborghini Aventador</h1>
+        <p class="lead text-secondary">Quickly design and customize responsive mobile-first sites with Bootstrap, the world’s most popular front-end open source toolkit, featuring Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful JavaScript plugins.</p>
+        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+          <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Primary</button>
+          <button type="button" class="btn btn-outline-primary btn-lg px-4">Default</button>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <!-- models  -->
+    <div class="container" id="models">
+    <h1 class="text-center text-light mb-5">Car Models</h1>
+    <div class="row mb-2">
+    <div class="col-md-6">
+      <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+        <div class="col p-4 d-flex flex-column position-static">
+          <div class="d-inline-block mb-2 text-warning">Car Model</div>
+          <h3 class="mb-0 text-light">Lamborghini Truck</h3>
+          <div class="mb-1 text-muted">Nov 12</div>
+          <p class="card-text mb-auto text-secondary">This is a wider card with supporting text below as a natural lead-in to additional content.</p>
+          <a href="#" class="stretched-link">Continue reading</a>
+        </div>
+        <div class="col-auto d-none d-lg-block">
+        <img src="https://s1.cdn.autoevolution.com/images/news/gallery/custom-2022-lambo-urus-feels-like-a-big-blue-baby-sounds-like-an-akrapovic-rascal_8.jpg" alt="" width="200" height="250">
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+        <div class="col p-4 d-flex flex-column position-static">
+          <div class="d-inline-block mb-2 text-warning">Car Model</div>
+          <h3 class="mb-0 text-light">Lamborghini</h3>
+          <div class="mb-1 text-muted">Nov 12</div>
+          <p class="card-text mb-auto text-secondary">This is a wider card with supporting text below as a natural lead-in to additional content.</p>
+          <a href="#" class="stretched-link">Continue reading</a>
+        </div>
+        <div class="col-auto d-none d-lg-block">
+        <img src="https://preview.redd.it/9ilk8ylfp5881.jpg?auto=webp&s=d3a7e8d1db412c1550082d4b3e214b9d743a559c" alt="" width="200" height="250">
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+        <div class="col p-4 d-flex flex-column position-static">
+          <div class="d-inline-block mb-2 text-warning">Car Model</div>
+          <h3 class="mb-0 text-light">Lamborghini</h3>
+          <div class="mb-1 text-muted">Nov 12</div>
+          <p class="card-text mb-auto text-secondary">This is a wider card with supporting text below as a natural lead-in to additional content.</p>
+          <a href="#" class="stretched-link">Continue reading</a>
+        </div>
+        <div class="col-auto d-none d-lg-block">
+        <img src="https://rodeoexoticrentals.com/wp-content/uploads/2023/11/b0fa4a79-0531-447f-8874-f182c8907173.jpg" alt="" width="200" height="250">
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+        <div class="col p-4 d-flex flex-column position-static">
+          <div class="d-inline-block mb-2 text-warning">Car Model</div>
+          <h3 class="mb-0 text-light">Lamborghini</h3>
+          <div class="mb-1 text-muted">Nov 12</div>
+          <p class="card-text mb-auto text-secondary">This is a wider card with supporting text below as a natural lead-in to additional content.</p>
+          <a href="#" class="stretched-link">Continue reading</a>
+        </div>
+        <div class="col-auto d-none d-lg-block">
+        <img src="https://i.pinimg.com/originals/10/8c/2d/108c2df122399e89784e52863ed74753.jpg" alt="" width="200" height="250">
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+
+    <!-- cards  -->
+    <div class="container" id="services">
+    <h1 class="text-center text-light my-5">Our Services</h1>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="https://files.gta5mod.net/mods/2019/09/2015-Lamborghini-Aventador-SV-1200x675.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Lamborghini</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <button type="button" class="btn btn-primary">See More</button>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.Jr-0eN7nzYoburcUDDTkRQHaEK?pid=Api&P=0&h=220" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Lamborghini</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <button type="button" class="btn btn-primary">See More</button>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://i0.wp.com/houseofaceonline.com/wp-content/uploads/2017/12/2017-lamborghini-huracan-lp-610-4-avio.jpg?fit=1024%2C576&ssl=1" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Lamborghini</h5>
+        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p>
+        <button type="button" class="btn btn-primary">See More</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+
+    <!-- pricing  -->
+    <div class="container">
+    <div class="pricing-header p-3 pb-md-4 mx-auto text-center mt-5">
+      <h1 class="display-4 fw-normal text-light">Pricing</h1>
+      <p class="fs-6 text-muted">Quickly build an effective pricing table for your potential customers with this Bootstrap example. It’s built with default Bootstrap components and utilities with little customization.</p>
+    </div>
+    <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+      <div class="col">
+        <div class="card mb-4 rounded-3 shadow-sm">
+          <div class="card-header py-3">
+            <h4 class="my-0 fw-normal">Free</h4>
+          </div>
+          <div class="card-body">
+            <h1 class="card-title pricing-card-title">$0<small class="text-muted fw-light">/mo</small></h1>
+            <ul class="list-unstyled mt-3 mb-4">
+              <li>10 users included</li>
+              <li>2 GB of storage</li>
+              <li>Email support</li>
+              <li>Help center access</li>
+            </ul>
+            <button type="button" class="w-100 btn btn-lg btn-outline-primary">Buy Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card mb-4 rounded-3 shadow-sm">
+          <div class="card-header py-3">
+            <h4 class="my-0 fw-normal">Pro</h4>
+          </div>
+          <div class="card-body">
+            <h1 class="card-title pricing-card-title">$15<small class="text-muted fw-light">/mo</small></h1>
+            <ul class="list-unstyled mt-3 mb-4">
+              <li>20 users included</li>
+              <li>10 GB of storage</li>
+              <li>Priority email support</li>
+              <li>Help center access</li>
+            </ul>
+            <button type="button" class="w-100 btn btn-lg btn-primary">Buy Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card mb-4 rounded-3 shadow-sm border-primary">
+          <div class="card-header py-3 text-white bg-primary border-primary">
+            <h4 class="my-0 fw-normal">Enterprise</h4>
+          </div>
+          <div class="card-body">
+            <h1 class="card-title pricing-card-title">$29<small class="text-muted fw-light">/mo</small></h1>
+            <ul class="list-unstyled mt-3 mb-4">
+              <li>30 users included</li>
+              <li>15 GB of storage</li>
+              <li>Phone and email support</li>
+              <li>Help center access</li>
+            </ul>
+            <button type="button" class="w-100 btn btn-lg btn-primary">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <!-- contact  -->
+    <div class="container mb-5" id="contact">
+    <h1 class="text-center text-light my-5">Contact Us</h1>
+    <form class="row g-3 mb-5">
+    <div class="col-md-6">
+    <label for="userName" class="form-label text-light">User name</label>
+    <input type="text" class="form-control" id="userName" placeholder="Enter Name">
+  </div>
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label text-light">Email</label>
+    <input type="email" class="form-control" id="inputEmail4" placeholder="Enter Email">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label text-light">Password</label>
+    <input type="password" class="form-control" id="inputPassword4" placeholder="Enter Password">
+  </div>
+  <div class="col-md-6">
+    <label for="address" class="form-label text-light">Address</label>
+    <input type="address" class="form-control" id="address" placeholder="Home Address">
+  </div>
+  <div class="col-12">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="gridCheck">
+      <label class="form-check-label text-light" for="gridCheck">
+        Check me out
+      </label>
+    </div>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </div>
+    </form>
+    </div>
+
+    <!-- footer -->
+    <footer class="blog-footer text-center p-4 bg-dark">
+    <p class="text-secondary">&copy;Car Mania | All rights reserved
+    </p>
+    </footer>
+    <!-- <button class="btn btn-success" type="submit">Button</button> -->
+
+    <!-- bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</body>
+</html>
